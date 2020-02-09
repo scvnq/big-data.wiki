@@ -12,8 +12,7 @@ Bonus Question: Determine the prime number in input and print number only once
 
 **Code and Result**
 
-1.
-Import sourcecode to intelliJ, output wordcount and HUE
+1.Import sourcecode to intelliJ, output wordcount and HUE
 
 ![](https://github.com/scvnq/big-data/blob/master/image2/Screen%20Shot%202020-02-09%20at%207.07.27%20AM.png)
 
@@ -35,9 +34,10 @@ HUE
 
 Bonus Question:
 
+![](https://github.com/scvnq/big-data/blob/master/image2/Screen%20Shot%202020-02-09%20at%202.17.07%20PM.png)
+
 ![](https://github.com/scvnq/big-data/blob/master/image2/Screen%20Shot%202020-02-09%20at%202.17.34%20PM.png)
 
-![](https://github.com/scvnq/big-data/blob/master/image2/Screen%20Shot%202020-02-09%20at%202.17.07%20PM.png)
 
 result:
 
