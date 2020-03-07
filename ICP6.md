@@ -26,6 +26,12 @@ Edit Schema
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-02%20at%202.44.51%20PM.png)
 
+I edited schema like this:
+
+I added the "require =false" to <name=_s>, in order to the value can be null.
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%206.51.14%20PM.png)
+
 Import the dataset to the schema
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-03%20at%2010.41.06%20AM.png)
@@ -68,7 +74,7 @@ Similar step to create collection
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.31.15%20PM.png)
 
-insert the book data to the schema 
+Import the book dataset data to the schema 
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.47.34%20PM.png)
 
@@ -93,3 +99,7 @@ insert the book data to the schema
 5.select start=3 row=8
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%208.05.52%20PM.png)
+
+Conclusion:
+
+In this ICP ,the most difficult edit the schema.We didn't know how to edit the schema to match the dataset. Finally, I completed it.
