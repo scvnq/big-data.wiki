@@ -60,10 +60,36 @@ Task2:
 
 Created collection for Books datase and run 5 different queries
 
+Similar step to create collection 
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.21.29%20PM.png)
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.24.20%20PM.png)
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.31.15%20PM.png)
+
+insert the book data to the schema 
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.47.34%20PM.png)
+
 5 queries
 
 1.select the book which the author is [George  Marti]
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.53.58%20PM.png)
+
 2.select the book which the price is from 2 to 8
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%207.59.30%20PM.png)
+
 3.select the book which is out of stock 
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%208.01.16%20PM.png)
+
 4.select the book which the genre belong to fantasy
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%208.03.51%20PM.png)
+
 5.select start=3 row=8
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%208.05.52%20PM.png)
