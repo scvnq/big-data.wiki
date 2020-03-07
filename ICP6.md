@@ -59,3 +59,11 @@ show in the solr
 Task2:
 
 Created collection for Books datase and run 5 different queries
+
+5 queries
+
+1.select the book which the author is [George  Marti]
+2.select the book which the price is from 2 to 8
+3.select the book which is out of stock 
+4.select the book which the genre belong to fantasy
+5.select start=3 row=8
