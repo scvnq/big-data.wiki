@@ -34,5 +34,28 @@ show in the solr
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-03%20at%2010.41.38%20AM.png)
 
-query 
+5 queries
+
+1.
+
 ![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-03%20at%2010.42.04%20AM.png)
+
+2.select the data which initial release data from 2002-1-1 to 2007-3-2
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%206.29.47%20PM.png)
+
+3.select the data which id:0 to 150
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%206.34.13%20PM.png)
+
+4.select the data which directed by "Gray Lonnon"
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%206.31.34%20PM.png)
+
+5.select the data which genre is Japanese Movie drama
+
+![](https://github.com/scvnq/big-data/blob/master/ICP6/img/Screen%20Shot%202020-03-06%20at%206.32.50%20PM.png)
+
+Task2:
+
+Created collection for Books datase and run 5 different queries
