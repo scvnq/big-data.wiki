@@ -15,8 +15,20 @@
 2.    Import any data from the given data set and apply any commands like above.
 
 ### Step and result:
-1. Create KEYSPACE use command:
+Task1. Create KEYSPACE use command:
 
-_- REATE KEYSPACE KEYSPACENAME WITH REPLICATION={'class':'SimpleStrategy','replication_factor':3}_
+_- CREATE KEYSPACE KEYSPACENAME WITH REPLICATION={'class':'SimpleStrategy','replication_factor':3}_
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-09%20at%206.51.38%20PM.png)
+
+Task2: 5 Queries
+
+Step1: Use the KEYSPACE just create
+
+Command：use KEYSPACENAME
+
+Step2: Create table named employees
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-09%20at%208.06.09%20PM.png)
 
 
