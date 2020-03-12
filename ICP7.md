@@ -87,3 +87,7 @@ Bonus:
 
 
 
+select initcap(lastname) "Name", length(lastname) "Length of Name"
+from employees
+where last_name like 'J%' or last_name like 'G%' or last_name like 'S%'
+order by last_name;
