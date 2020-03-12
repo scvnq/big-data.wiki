@@ -31,4 +31,37 @@ Step2: Create table named employees
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-09%20at%208.06.09%20PM.png)
 
+Step3: Insert data so the employees table. (copy from the local），and then select the data from employees to check if the data has been import successful.
 
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%202.56.10%20PM.png)
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%202.56.22%20PM.png)
+
+Step4: do the  query 
+
+1.List the empID,ename,jobtitle,and hiredate of employee from the employee table.
+
+Conmmand:
+
+-select employee_id, lastname,hiredate from employees;
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%202.59.36%20PM.png)
+
+2.List the name,salary of the employees who are clerks.
+
+Conmmand:
+
+-select lastname,salary from employees where jobtitle='clerks' allow filtering;
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.02.39%20PM.png)
+
+3.List the name,job,salary of every employee joined on ‘february18,2000’,
+
+Conmmand:
+
+-select lastname,jobtitle,salary from employees where hiredate > '2000-02-18' allow filtering;
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.06.46%20PM.png)
+
+4.List name and annual salary of all the employees.
+
+5.Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
