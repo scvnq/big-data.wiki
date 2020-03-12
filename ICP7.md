@@ -64,4 +64,26 @@ Conmmand:
 
 4.List name and annual salary of all the employees.
 
+Conmmand:
+
+-select lastname, salary from employees;
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.09.05%20PM.png)
+
 5.Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.
+
+Conmmand:
+
+-select lastname, salary,managerid  from employees where salary = 45000 allow filtering;
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.10.30%20PM.png)
+
+Bonus:
+
+1.Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.
+
+
+2.Import any data from the given data set and apply any commands like above.
+
+
+
