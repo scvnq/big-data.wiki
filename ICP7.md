@@ -101,9 +101,9 @@ Some queries:
 ### Conclusion:
 Through learning Cassandra, I know that there are many differences between CQL and SQL. I also encountered many problems. I'm still learning it.
 
-Problem 1:where syntax does not support or
+Problem 1: Cassandra where syntax does not support OR
 
-Problem 2: the Cassandra branch does not support fuzzy queries
+Problem 2: Cassandra branch does not support fuzzy queries
 
 ### Reference:
 
