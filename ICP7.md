@@ -79,6 +79,15 @@ Conmmand:
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.10.30%20PM.png)
 
 ### Bonus:
+
+Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.
+
+The Cassandra branch does not support fuzzy queries.The LIKE operation is not supported, and cassandra3.4 can be used later, but with many limitations.
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%203.01.24%20PM.png)
+
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%203.01.49%20PM.png)
+
 Create a new table named  catfood2, and then import the data
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.17.17%20AM.png)
@@ -88,3 +97,14 @@ Some queries:
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.44.25%20AM.png)
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.46.31%20AM.png)
+
+### Conclusion:
+Through learning Cassandra, I know that there are many differences between CQL and SQL. I also encountered many problems. I'm still learning it.
+
+Problem 1:where syntax does not support or
+
+Problem 2: the Cassandra branch does not support fuzzy queries
+
+### Reference:
+
+http://www.tsoft.se/wp/2016/08/12/sql-like-operation-in-cassandra-is-possible-in-v3-4/
