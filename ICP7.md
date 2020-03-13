@@ -78,16 +78,13 @@ Conmmand:
 
 ![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-12%20at%203.10.30%20PM.png)
 
-Bonus:
+### Bonus:
+Create a new table named  catfood2, and then import the data
 
-1.Write a query that displays last names with first letter capitalized and all other letters in lowercase and length of lastnames whose lastnames start with J, G or S.
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.17.17%20AM.png)
 
+Some queries:
 
-2.Import any data from the given data set and apply any commands like above.
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.44.25%20AM.png)
 
-
-
-select initcap(lastname) "Name", length(lastname) "Length of Name"
-from employees
-where last_name like 'J%' or last_name like 'G%' or last_name like 'S%'
-order by last_name;
+![](https://github.com/scvnq/big-data/blob/master/ICP7/img/Screen%20Shot%202020-03-13%20at%2012.46.31%20AM.png)
