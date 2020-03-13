@@ -1,10 +1,7 @@
 **#16 Chen Sun**
-### Lesson Title: CassandraLesson 
+### Lesson Title: Cassandra Lesson 
 
 ### Description: Independent Column based No SQL Tool -Cassandra
-
-### Lesson Overview: •Cassandra Introduction•Strengths•Architecture•Data Types•Commands
-
 **Task1: Create a KEYSPACE**
 
 **Task2: 5 Queries**
