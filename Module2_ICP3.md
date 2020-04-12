@@ -20,11 +20,11 @@
 
 **1.Apply the basic queries related to Joins and aggregate functions(at least 2)**
 
-**2.Write a query to fetch 13th Row in the dataset. **
+**2.Write a query to fetch 13th Row in the dataset.**
 
 ### Part –3:(bonus)
 
-1.Write a parseLine method to split the comma-delimited row and create a Data frame.
+**1.Write a parseLine method to split the comma-delimited row and create a Data frame.**
 
 ### Tools
 
