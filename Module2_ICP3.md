@@ -131,11 +131,11 @@ join function2:
 
 1.Write a parseLine method to split the comma-delimited row and create a Data frame.
 
-![](https://github.com/scvnq/big-data/blob/master/Module2_ICP3/img/Screen%20Shot%202020-04-11%20at%209.55.28%20PM.png)
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP3/img/Screen%20Shot%202020-04-12%20at%208.54.23%20PM.png)
 
 **Result**
 
-![](https://github.com/scvnq/big-data/blob/master/Module2_ICP3/img/Screen%20Shot%202020-04-11%20at%209.55.09%20PM.png)
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP3/img/Screen%20Shot%202020-04-12%20at%208.54.32%20PM.png)
 
 ### Conclusion:
 
