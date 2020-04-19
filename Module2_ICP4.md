@@ -78,7 +78,7 @@ Spark Streaming received from a data server listening on a TCP socket.
 
 Netcat and stream need to run together. Find log generation solution take some times.
 
-### Reference 
+### References
 
 https://chrisalbon.com/scala/basics/random_integer_between_two_values/
 
