@@ -61,6 +61,14 @@ Result:
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP6/Screen%20Shot%202020-05-03%20at%204.21.40%20PM.png)
 
+**Bonus:** BFS
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP6/bonus.png)
+
+**Output**
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP6/bonus_1.png)
+
 ### References:
 
  Graph Frames: https://github.com/graphframes/graphframes/blob/master/docs/user-guide.md
