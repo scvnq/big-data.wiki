@@ -44,17 +44,27 @@ Code and Result:
 
 **a.Naïve Bayes**
 
+Load data, split it into training and test sets
+
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-A.png)
 
 **Output:**
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-A-1.png)
 
+Execute #Predictions, #Accuracy, #Report
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-A-2.png)
+
 **b.Decision Tree**
 
 Load data, split it into training and test sets, train on the first dataset, and then evaluate on the held-out test set.
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-B.png)
+
+Execute #Predictions, #Accuracy, #Report
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-BB.png)
 
 **Output:**
 
