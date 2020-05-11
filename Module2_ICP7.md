@@ -139,7 +139,7 @@ Load  dataset, split it into train and test, and use Logistic Regression to fit 
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/3-b-1.png)
 
-**Bonus(Precision. Recall, and F1-score have been done for each task):**
+**Bonus(Precision. Recall, and F1-score have been done for each task)**
 
 ### Limitations:
 None
