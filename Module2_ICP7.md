@@ -82,6 +82,10 @@ Execute #Predictions, #Accuracy, #Report
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-B-1.png)
 
+#Predictions, #Accuracy, #Report
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-B-2.png)
+
 **c.Random Forest**
 
 Random forests are ensembles of decision trees. Random forests are one of the most successful machine learning models for classification and regression. They combine many decision trees in order to reduce the risk of overfitting
