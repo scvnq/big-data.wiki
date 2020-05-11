@@ -94,6 +94,10 @@ Load dataset, split it into training and test sets, train on the first dataset, 
 
 ![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-C-1.png)
 
+Execute #Predictions, #Accuracy, #Report
+
+![](https://github.com/scvnq/big-data/blob/master/Module2_ICP7/1-C-2.png)
+
 
 **Task2:**
 
